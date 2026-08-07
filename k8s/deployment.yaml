@@ -1,0 +1,51 @@
+# Deployment da aplicacao de exemplo (Flask) usada na atividade de escalabilidade.
+# Passo 1: 3 replicas + probes de liveness e readiness + restartPolicy Always.
+# Passo 2: requests/limits de CPU (necessarios para o HPA calcular o percentual de uso).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: devops-app
+  labels:
+    app: devops-app
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: devops-app
+  template:
+    metadata:
+      labels:
+        app: devops-app
+      annotations:
+        # Passo 3: sinaliza ao Prometheus que este pod deve ser monitorado (scrape) e
+        # em qual porta/caminho encontrar o endpoint /metrics.
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "5000"
+        prometheus.io/path: "/metrics"
+    spec:
+      restartPolicy: Always
+      containers:
+        - name: devops-app
+          image: devops-app:v1
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 5000
+          resources:
+            requests:
+              cpu: "100m"
+            limits:
+              cpu: "250m"
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: 5000
+            initialDelaySeconds: 3
+            periodSeconds: 5
+            failureThreshold: 3
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 5000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+            failureThreshold: 3

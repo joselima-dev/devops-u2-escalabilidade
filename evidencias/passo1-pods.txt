@@ -1,0 +1,13 @@
+=== kubectl get pods -o wide ===
+NAME                          READY   STATUS    RESTARTS   AGE   IP           NODE       NOMINATED NODE   READINESS GATES
+devops-app-7c7c685f84-2n2ds   1/1     Running   0          14s   10.244.0.4   minikube   <none>           <none>
+devops-app-7c7c685f84-g7897   1/1     Running   0          14s   10.244.0.3   minikube   <none>           <none>
+devops-app-7c7c685f84-j4nxv   1/1     Running   0          14s   10.244.0.5   minikube   <none>           <none>
+
+=== kubectl get deployment ===
+NAME         READY   UP-TO-DATE   AVAILABLE   AGE
+devops-app   3/3     3            3           14s
+
+=== kubectl get svc ===
+NAME         TYPE        CLUSTER-IP    EXTERNAL-IP   PORT(S)   AGE
+devops-app   ClusterIP   10.99.64.12   <none>        80/TCP    14s

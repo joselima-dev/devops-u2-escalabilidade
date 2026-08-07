@@ -1,0 +1,9 @@
+=== estado inicial do HPA (em repouso) ===
+NAME             REFERENCE               TARGETS       MINPODS   MAXPODS   REPLICAS   AGE
+devops-app-hpa   Deployment/devops-app   cpu: 1%/50%   2         5         3          45s
+
+=== kubectl top pods (em repouso) ===
+NAME                          CPU(cores)   MEMORY(bytes)   
+devops-app-7c7c685f84-2n2ds   2m           30Mi            
+devops-app-7c7c685f84-g7897   2m           30Mi            
+devops-app-7c7c685f84-j4nxv   1m           29Mi            

@@ -1,0 +1,4 @@
+=== /api/v1/targets (resumo: job, url, saude, ultimo erro) ===
+job=kubernetes-pods scrapeUrl=http://10.244.0.15:5000/metrics health=up lastError=
+job=kubernetes-pods scrapeUrl=http://10.244.0.13:5000/metrics health=up lastError=
+job=prometheus-self scrapeUrl=http://localhost:9090/metrics health=up lastError=

@@ -1,0 +1,16 @@
+# Service do tipo ClusterIP: distribui (faz o balanceamento de carga) as requisicoes
+# entre todos os pods que tiverem a label app=devops-app e estiverem "Ready".
+apiVersion: v1
+kind: Service
+metadata:
+  name: devops-app
+  labels:
+    app: devops-app
+spec:
+  selector:
+    app: devops-app
+  ports:
+    - name: http
+      port: 80
+      targetPort: 5000
+  type: ClusterIP

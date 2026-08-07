@@ -1,0 +1,6 @@
+# Passo 3: namespace dedicado para as ferramentas de observabilidade,
+# separado do namespace "default" onde roda a aplicacao.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: monitoramento

@@ -1,0 +1,41 @@
+=== 20 chamadas em / feitas de dentro do cluster, via o Service (mostra o balanceamento entre os 3 pods) ===
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-2n2ds"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-2n2ds"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-g7897"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-2n2ds"}
+ [http_status=200]
+{"mensagem":"ola, aplicacao no ar","pod":"devops-app-7c7c685f84-j4nxv"}
+ [http_status=200]

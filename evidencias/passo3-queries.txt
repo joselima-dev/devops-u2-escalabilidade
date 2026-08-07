@@ -1,0 +1,14 @@
+=== consulta PromQL: up (1 = alvo saudavel e sendo coletado) ===
+prometheus-self localhost:9090 => 1
+kubernetes-pods 10.244.0.15:5000 => 1
+kubernetes-pods 10.244.0.13:5000 => 1
+
+=== gerando mais trafego real para os contadores subirem antes da proxima consulta ===
+
+=== consulta PromQL: app_requests_total (contador de requisicoes por rota e por pod) ===
+endpoint=/healthz pod=devops-app-7c7c685f84-2n2ds valor=313
+endpoint=/ pod=devops-app-7c7c685f84-2n2ds valor=11
+endpoint=/carga pod=devops-app-7c7c685f84-2n2ds valor=229
+endpoint=/healthz pod=devops-app-7c7c685f84-j4nxv valor=308
+endpoint=/ pod=devops-app-7c7c685f84-j4nxv valor=19
+endpoint=/carga pod=devops-app-7c7c685f84-j4nxv valor=235

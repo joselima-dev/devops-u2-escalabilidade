@@ -1,0 +1,21 @@
+=== evolucao do HPA apos o fim da carga (esperando estabilizar e reduzir; o HPA tem uma janela de estabilizacao de ~5min antes de reduzir) ===
+[22:19:34] devops-app-hpa   Deployment/devops-app   cpu: 112%/50%   2     5     5     5m10s
+[22:19:54] devops-app-hpa   Deployment/devops-app   cpu: 112%/50%   2     5     5     5m30s
+[22:20:14] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     5m51s
+[22:20:35] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     6m11s
+[22:20:55] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     6m31s
+[22:21:15] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     6m51s
+[22:21:35] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     7m12s
+[22:21:56] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     7m32s
+[22:22:16] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     7m52s
+[22:22:36] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     8m12s
+[22:22:56] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     8m32s
+[22:23:16] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     8m53s
+[22:23:37] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     9m13s
+[22:23:57] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     9m33s
+[22:24:17] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     9m53s
+[22:24:37] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     10m
+[22:24:58] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     5     10m
+[22:25:18] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     2     10m
+[22:25:38] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     2     11m
+[22:25:58] devops-app-hpa   Deployment/devops-app   cpu: 2%/50%   2     5     2     11m

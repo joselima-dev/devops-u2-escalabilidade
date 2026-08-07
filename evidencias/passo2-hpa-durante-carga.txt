@@ -1,0 +1,23 @@
+=== evolucao do HPA durante a carga (amostras a cada 10s por ~220s) ===
+[22:15:33] devops-app-hpa   Deployment/devops-app   cpu: 1%/50%   2     5     3     69s
+[22:15:43] devops-app-hpa   Deployment/devops-app   cpu: 1%/50%   2     5     3     80s
+[22:15:54] devops-app-hpa   Deployment/devops-app   cpu: 1%/50%   2     5     3     90s
+[22:16:04] devops-app-hpa   Deployment/devops-app   cpu: 1%/50%   2     5     3     100s
+[22:16:14] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     3     110s
+[22:16:24] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     3     2m
+[22:16:34] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     5     2m10s
+[22:16:44] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     5     2m20s
+[22:16:54] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     5     2m30s
+[22:17:04] devops-app-hpa   Deployment/devops-app   cpu: 86%/50%   2     5     5     2m40s
+[22:17:14] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     2m50s
+[22:17:24] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     3m
+[22:17:34] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     3m11s
+[22:17:45] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     3m21s
+[22:17:55] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     3m31s
+[22:18:05] devops-app-hpa   Deployment/devops-app   cpu: 125%/50%   2     5     5     3m41s
+[22:18:15] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     3m51s
+[22:18:25] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     4m1s
+[22:18:35] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     4m11s
+[22:18:45] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     4m21s
+[22:18:55] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     4m31s
+[22:19:05] devops-app-hpa   Deployment/devops-app   cpu: 130%/50%   2     5     5     4m41s
